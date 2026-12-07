@@ -1,4 +1,4 @@
-# Verifier check
+# Verifier Check
 
 A small Python experiment based on the arXiv preprint "Garbage In, Verified Out When the Verifier Is Wrong" (arXiv:2612.05155).
 It shows a repair loop that obeys a checker reading the wrong column, and an input check that stops it.
