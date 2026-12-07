@@ -4,6 +4,11 @@ A small Python experiment based on the arXiv preprint "Garbage In, Verified Out 
 It shows a repair loop that obeys a checker reading the wrong column, and an input check that stops it.
 All trip data is invented.
 
+## Download
+
+- [Download verifier-check.exe](https://github.com/polarvapourer/Verifier-Check/releases/download/v1.0.0/verifier-check.exe) (Windows, no Python needed)
+- [Latest release](https://github.com/polarvapourer/Verifier-Check/releases/latest)
+
 ## Run it
 
 Requires Python 3.10 or newer. No packages to install and no settings or keys needed.
