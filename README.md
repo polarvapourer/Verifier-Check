@@ -11,6 +11,10 @@ Requires Python 3.10 or newer. No packages to install and no settings or keys ne
     python main.py
     python -m unittest -v
 
+## References
+
+Kervin Joshua, L. and Kim, I. (2026). Garbage in, verified out when the verifier is wrong. arXiv. Available at: [Garbage in, verified out when the verifier is wrong Paper](https://arxiv.org/abs/2612.05155v1)
+
 ## Licence
 
 MIT. See LICENSE.
