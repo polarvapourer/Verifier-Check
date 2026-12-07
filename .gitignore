@@ -1,0 +1,20 @@
+# Secrets and local settings: never upload these
+.env
+
+# Python's own cache files and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor settings, which can contain local paths
+.idea/
+.vscode/
+
+# Build output, logs and generated data
+out/
+target/
+build/
+dist/
+*.log
+output/
