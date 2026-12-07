@@ -49,3 +49,5 @@ def main():
 # not when another file imports it (the tests do that).
 if __name__ == "__main__":
     main()
+
+input("Press Enter to exit")
